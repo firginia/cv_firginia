@@ -1,0 +1,243 @@
+/* GANTI SELURUH ISI TAG <style> DENGAN KODE DI BAWAH INI */
+<style>
+    /* Definisi Warna */
+    :root {
+        --dark-gray: #494c4a;
+        --light-brown: #c9b19d;
+        --text-light: #ffffff;
+        --text-dark: #212529;
+        --primary-highlight: #ffc107; /* Kuning untuk rating/highlight */
+    }
+    
+    body {
+        background-color: #f0f0f0; 
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    /* Skill Items dengan Progress Bar + Icons */
+.skill-item-with-icon {
+    padding: 15px;
+    border-radius: 12px;
+    background: rgba(255, 255, 255, 0.7);
+    border: 1px solid rgba(108, 92, 231, 0.1);
+    transition: all 0.3s ease;
+}
+
+.skill-item-with-icon:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(108, 92, 231, 0.15);
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.skill-icon-container {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #f5f7ff, #e0d9f4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 10px rgba(108, 92, 231, 0.2);
+}
+
+.skill-name {
+    color: var(--main-purple);
+    font-size: 1rem;
+}
+
+.skill-level-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.level-text {
+    background: var(--pink-accent);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.skill-stars {
+    color: #FFD700;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+.skill-progress {
+    background: rgba(108, 92, 231, 0.1);
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.skill-progress .progress-bar {
+    position: relative;
+    transition: width 1.5s ease-in-out;
+    box-shadow: 0 2px 8px rgba(108, 92, 231, 0.3);
+}
+
+.progress-text {
+    position: absolute;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Animation untuk progress bar */
+.skill-progress .progress-bar {
+    animation: slideIn 1.5s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        width: 0% !important;
+    }
+    to {
+        width: inherit !important;
+    }
+}
+
+    /* Container Utama CV */
+    .cv-container {
+        max-width: 1000px;
+        margin: 30px auto;
+        border-radius: 15px;
+        overflow: hidden; 
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+    
+    /* ------------------- KOLOM KIRI (CONTACT & EXPERIENCE) ------------------- */
+    .left-column {
+        background-color: var(--dark-gray);
+        color: var(--text-light);
+    }
+
+    /* Header (Nama & Foto) */
+    .header-section {
+        background-color: var(--dark-gray);
+        /* Menyesuaikan padding agar simetris dengan kolom kanan */
+        padding: 40px; 
+    }
+
+    .profile-img-container {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%; 
+        overflow: hidden;
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        margin-bottom: 20px;
+        /* Tambahan: Pastikan foto ada di pojok kiri atas seperti template */
+        float: left; 
+        margin-right: 20px;
+    }
+    
+    /* CLEARFIX untuk membersihkan float setelah foto */
+    .header-content::after {
+        content: "";
+        display: table;
+        clear: both;
+    }
+
+    .name-title {
+        color: var(--text-light);
+        /* Penyesuaian Font Size agar lebih rapi */
+        font-size: 2.5rem; 
+        font-weight: 400; /* Font tipis untuk nama depan */
+        line-height: 1;
+        margin-bottom: 0;
+        margin-top: 10px; /* Jarak dari foto */
+    }
+    .name-lastname {
+        font-size: 3.5rem; /* Font besar untuk nama belakang */
+        font-weight: 700;
+        line-height: 1;
+    }
+
+    /* Section Pengalaman & Kontak */
+    .section-left {
+        padding: 30px 40px;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .section-left-title {
+        font-size: 1.4rem;
+        font-weight: 600;
+        color: var(--primary-highlight);
+        margin-bottom: 20px;
+        text-transform: uppercase;
+    }
+
+    .experience-item h6 {
+        font-weight: 600;
+        color: var(--text-light); /* Judul pengalaman berwarna terang */
+        margin-bottom: 2px;
+    }
+    .experience-item p.title-date {
+        color: var(--primary-highlight); /* Tanggal/institusi berwarna highlight */
+        font-size: 0.95rem;
+        margin-bottom: 5px;
+        font-weight: 500;
+    }
+    .experience-item p.description {
+        font-size: 0.9rem;
+        color: #d1d1d1;
+    }
+
+    /* ------------------- KOLOM KANAN (ABOUT, EDU, SKILLS) ------------------- */
+    .right-column {
+        background-color: var(--light-brown);
+        color: var(--text-dark);
+        padding: 40px;
+    }
+
+    .section-right-title {
+        font-size: 1.6rem;
+        font-weight: 700;
+        margin-top: 25px;
+        margin-bottom: 15px;
+        color: var(--text-dark);
+        border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+        padding-bottom: 5px;
+        text-transform: uppercase;
+    }
+    .about-section p {
+        line-height: 1.6;
+    }
+
+    .education-item {
+        margin-bottom: 20px;
+    }
+    .education-item h6 {
+        font-weight: 600;
+        margin-bottom: 0;
+    }
+    .education-item p {
+        font-size: 0.95rem;
+    }
+
+    .skill-list span {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: 500;
+    }
+    .skill-list .fa-star {
+        margin-right: 3px;
+    }
+    
+    /* Responsifitas untuk Mobile: Mengatur ulang Header */
+    @media (max-width: 991.98px) {
+        .header-section {
+            text-align: center;
+        }
+        .profile-img-container {
+            float: none;
+            margin: 0 auto 20px auto;
+        }
+    }
+</style>
